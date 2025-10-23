@@ -1,0 +1,109 @@
+/* Global Body */
+body {
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.product-container {
+  max-width: 960px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #1b5e20;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.search-input, .sort-dropdown {
+  padding: 14px 18px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255,255,255,0.45);
+  box-shadow: inset 3px 3px 8px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+}
+
+.search-input:focus, .sort-dropdown:focus {
+  background: rgba(255,255,255,0.7);
+  box-shadow: inset 3px 3px 12px rgba(0,0,0,0.15);
+}
+
+
+.sort-dropdown:hover {
+  background: rgba(255,255,255,0.65);
+}
+
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  padding: 25px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.15), -8px -8px 20px rgba(255,255,255,0.3);
+  text-align: center;
+  transition: transform 0.5s ease, box-shadow 0.5s ease, background 0.4s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.08);
+  box-shadow: 12px 12px 25px rgba(0,0,0,0.2), -12px -12px 25px rgba(255,255,255,0.35);
+  background: rgba(255,255,255,0.35);
+}
+
+.product-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  color: #0d5302;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+
+.product-card p {
+  margin: 6px 0;
+  color: #1b5e20;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-input, .sort-dropdown {
+    width: 90%;
+  }
+}
